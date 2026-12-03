@@ -1,0 +1,21 @@
+# Jenkins configuration as code: one pipeline job that builds the
+# Jenkinsfile from the repository given in REPO_URL.
+jenkins:
+  systemMessage: "Local Jenkins for erlang-llm-rpc"
+  numExecutors: 2
+
+jobs:
+  - script: >
+      pipelineJob('erlang-llm-rpc') {
+        definition {
+          cpsScm {
+            scm {
+              git {
+                remote { url('${REPO_URL}') }
+                branch('*/main')
+              }
+            }
+            scriptPath('Jenkinsfile')
+          }
+        }
+      }

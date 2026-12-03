@@ -1,0 +1,9 @@
+mode,crash_prob,steps,restarts,retried_requests,exact_output,steps_per_s
+relay,0.00,1000,0,0,true,424.40
+relay,0.01,1000,45,45,true,444.35
+relay,0.05,1000,216,216,true,343.24
+relay,0.10,1000,447,447,true,257.12
+direct,0.00,1000,0,0,true,379.05
+direct,0.01,1000,40,40,true,448.56
+direct,0.05,1000,220,220,true,295.06
+direct,0.10,1000,512,512,true,194.32

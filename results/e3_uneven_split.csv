@@ -1,0 +1,5 @@
+split,layers_per_server,sessions,steps_per_s
+equal,7+7+7+7,1,361.27
+equal,7+7+7+7,8,906.32
+proportional,8+8+8+4,1,377.76
+proportional,8+8+8+4,8,1441.92

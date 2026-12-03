@@ -1,0 +1,11 @@
+{application, llm_rpc, [
+    {description, "llama.cpp-style layer-split inference over Erlang processes"},
+    {vsn, "0.1.0"},
+    {registered, [llm_rpc_sup, llm_rpc_server_sup]},
+    {mod, {llm_rpc_app, []}},
+    {applications, [kernel, stdlib]},
+    %% Restarts allowed per period before the server supervisor gives up.
+    %% Raised from the OTP default (1 per 5 s) because the fault-injection
+    %% experiments crash servers on purpose, many times per second.
+    {env, [{restart_intensity, 1000}, {restart_period, 1}]}
+]}.

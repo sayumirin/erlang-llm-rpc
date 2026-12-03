@@ -1,0 +1,17 @@
+placement,servers,mode,messages_per_step,steps_per_s
+local,1,relay,2,421.32
+local,2,relay,4,459.17
+local,4,relay,8,461.78
+local,8,relay,16,477.61
+local,1,direct,2,467.88
+local,2,direct,3,508.50
+local,4,direct,5,468.97
+local,8,direct,9,462.02
+nodes,1,relay,2,354.58
+nodes,2,relay,4,320.33
+nodes,4,relay,8,222.49
+nodes,8,relay,16,166.40
+nodes,1,direct,2,354.99
+nodes,2,direct,3,311.02
+nodes,4,direct,5,236.35
+nodes,8,direct,9,195.56

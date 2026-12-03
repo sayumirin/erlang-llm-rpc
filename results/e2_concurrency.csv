@@ -1,0 +1,11 @@
+mode,sessions,steps_per_s
+relay,1,502.84
+relay,2,838.02
+relay,4,1406.32
+relay,8,1734.87
+relay,16,1758.98
+direct,1,492.23
+direct,2,828.29
+direct,4,1457.66
+direct,8,1682.76
+direct,16,1677.51
